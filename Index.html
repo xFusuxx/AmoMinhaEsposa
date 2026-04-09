@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAURICIO/FERNANDA</title>
+
+    <style>
+        body {
+            background-color: #f0f8ff;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            color: #ff4d6d;
+        }
+
+        p {
+            font-size: 18px;
+            color: #333;
+        }
+
+        button {
+            background-color: #ff4d6d;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #e63950;
+        }
+
+        #imagem {
+            margin-top: 20px;
+        }
+
+        img {
+            width: 250px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Para a melhor pessoa do mundo 💖</h1>
+    <p>Com certeza é você!</p>
+
+    <button onclick="alternarImagem()">Clique aqui para ver</button>
+
+    <div id="imagem" style="display: none;">
+        <img src="https://i.giphy.com/yjvfyJN1regrQLDxGl.webp" alt="gif">
+    </div>
+
+    <script>
+        function alternarImagem() {
+            let imagem = document.getElementById("imagem");
+
+            if (imagem.style.display === "none") {
+                imagem.style.display = "block";
+            } else {
+                imagem.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+</html>
